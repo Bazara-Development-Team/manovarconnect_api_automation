@@ -1,4 +1,5 @@
-.fixtures
-.node_modules
-.support
-.screenshots
+fixtures/*
+node_modules/*
+support/*
+screenshots/*
+cypress/e2e/ManovaConnectLogin/logout.cy.js
